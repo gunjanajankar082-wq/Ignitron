@@ -1,0 +1,5 @@
+60–90 second demo
+Prajwal: Our project Bengaluru: City Life turns everyday urban challenges into a playable SDG simulator.
+Show Start Your Day, wallet and minimap. Move with WASD and look with mouse. Approach a yellow mission marker and press E. Show the mission dialog, accept and show the reward and impact change. If possible show resident dialogue and vehicle entry.
+Explain: Missions currently complete through a dialog; money and impact are simulated. We plan deeper missions and saved progress.
+Close: Our aim is to help students and citizens understand sustainable city responsibilities.
